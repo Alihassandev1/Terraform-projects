@@ -22,6 +22,7 @@
 <text x="127" y="324" text-anchor="middle" fill="#d9c19a" font-family="Arial" font-size="9">var.backend_image</text>
 <text x="127" y="341" text-anchor="middle" fill="#d9c19a" font-family="Arial" font-size="9">var.lambda_image</text>
 <path d="M127 221V261" stroke="#82d9e7" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+<circle r="3.5" fill="#b2f3ef" filter="url(#glow)"><animateMotion dur="2.5s" repeatCount="indefinite" path="M127 222V259"/></circle>
 <rect x="48" y="389" width="158" height="100" rx="9" fill="#182f42" stroke="#45647b"/>
 <text x="127" y="414" text-anchor="middle" fill="#dcebf5" font-family="Arial" font-size="11" font-weight="700">Outside this stack</text>
 <text x="127" y="434" text-anchor="middle" fill="#a8bfd0" font-family="Arial" font-size="9">CI/CD and OIDC workflow</text>
