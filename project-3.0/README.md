@@ -6,60 +6,7 @@ PostgreSQL, ECS Fargate compute, S3 storage, and the CI/CD wiring described in
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    USER["User / Browser"]
 
-    subgraph GITHUB["GitHub — Three Independent Repositories"]
-        BE["image-service-backend"]
-        FE["image-service-frontend"]
-        LA["image-processor-lambda"]
-        CI["GitHub Actions + OIDC"]
-    end
-
-    subgraph AWS["AWS — us-east-1"]
-        subgraph PUBLIC["Public Subnets — AZ A and AZ B"]
-            ALB["Application Load Balancer<br/>HTTP 80 / HTTPS 443"]
-            NAT["NAT Gateways"]
-        end
-
-        subgraph PRIVATE["Private Subnets — AZ A and AZ B"]
-            subgraph ECS["ECS Fargate Cluster"]
-                FRONT["Frontend Service<br/>Next.js :3000"]
-                BACK["Backend Service<br/>NestJS :3001"]
-            end
-
-            RDS[("RDS PostgreSQL<br/>5432")]
-        end
-
-        S3[("S3 Image Bucket<br/>uploads/ and processed/")]
-        LAMBDA["Image Processor Lambda<br/>Node.js + Sharp"]
-        SM["Secrets Manager"]
-        CW["CloudWatch Logs"]
-        ECR["ECR — Three Image Repositories"]
-    end
-
-    USER -->|"HTTPS 443"| ALB
-    ALB -->|"HTTP 3000"| FRONT
-    ALB -->|"HTTP 3001"| BACK
-
-    FRONT -->|"API requests / WebSocket"| ALB
-    BACK -->|"PostgreSQL 5432"| RDS
-    BACK -->|"AWS SDK / HTTPS 443"| S3
-    USER -->|"Presigned PUT / GET — HTTPS 443"| S3
-
-    S3 -->|"Object-created event: uploads/"| LAMBDA
-    LAMBDA -->|"GetObject / PutObject — HTTPS 443"| S3
-    LAMBDA -->|"POST /internal/images/events — HTTPS 443"| ALB
-
-    BACK -->|"JWT / database credentials"| SM
-    ECS -->|"Logs — HTTPS 443"| CW
-
-    CI -->|"OIDC → AssumeRole"| AWS
-    CI -->|"Push images — HTTPS 443"| ECR
-    ECR -->|"Pull images — HTTPS 443"| ECS
-    NAT -.->|"Private subnet outbound access"| ECS
-```
 
 ### Flow in words
 
