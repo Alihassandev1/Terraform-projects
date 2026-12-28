@@ -7,7 +7,7 @@ PostgreSQL, ECS Fargate compute, S3 storage, and the CI/CD wiring described in
 ## Architecture
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Alihassandev1/Terraform-projects/main/README-Assets/aws-platform-architecture.svg" width="100%" alt="AWS architecture diagram for the image processing platform"/>
+<img src="https://raw.githubusercontent.com/Alihassandev1/Terraform-projects/main/project-3.0/README-Assets/aws-platform-architecture.svg" width="100%" alt="AWS architecture diagram" />
 </div>
 
 ### Flow in words
