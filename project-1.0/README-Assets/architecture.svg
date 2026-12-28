@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="430" viewBox="0 0 1040 430" role="img" aria-labelledby="title desc">
+<title id="title">Project 1.0 — Terraform public EC2 lab</title>
+<desc id="desc">A VPC with one public subnet, internet gateway, public route table, security group, three t3.micro EC2 instances, and a separate S3 bucket.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#172b3d"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d354b"/><stop offset="1" stop-color="#14283b"/></linearGradient>
+ <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#7dd8e8" stroke-width="1.4"/></marker>
+ <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1040" height="430" rx="18" fill="url(#bg)"/>
+<path d="M0 80H1040M0 390H1040" stroke="#29445b" opacity=".45"/>
+<text x="34" y="35" fill="#8faac2" font-family="monospace" font-size="11" letter-spacing="2">TERRAFORM / PROJECT 1.0</text>
+<text x="34" y="61" fill="#f1f6fb" font-family="Arial,sans-serif" font-size="20" font-weight="700">A public EC2 learning environment</text>
+<rect x="34" y="94" width="720" height="270" rx="14" fill="#102438" stroke="#4a718c" stroke-width="1.4"/>
+<text x="54" y="120" fill="#8bd6e5" font-family="monospace" font-size="11" letter-spacing="1">VPC · 10.1.0.0/16</text>
+<rect x="54" y="137" width="680" height="207" rx="10" fill="#142d40" stroke="#426a82" stroke-dasharray="5 4"/>
+<text x="72" y="159" fill="#a2bed2" font-family="Arial,sans-serif" font-size="11">PUBLIC SUBNET · 10.1.1.0/24</text>
+
+<rect x="82" y="183" width="126" height="48" rx="8" fill="url(#panel)" stroke="#5a829d"/>
+<text x="145" y="203" text-anchor="middle" fill="#f3f7fa" font-size="12" font-weight="700" font-family="Arial">Internet</text>
+<text x="145" y="218" text-anchor="middle" fill="#a1b7c9" font-size="9" font-family="Arial">0.0.0.0/0</text>
+<rect x="268" y="183" width="136" height="48" rx="8" fill="url(#panel)" stroke="#5a829d"/>
+<text x="336" y="203" text-anchor="middle" fill="#f3f7fa" font-size="12" font-weight="700" font-family="Arial">Internet Gateway</text>
+<text x="336" y="218" text-anchor="middle" fill="#a1b7c9" font-size="9" font-family="Arial">VPC attachment</text>
+<rect x="462" y="183" width="226" height="48" rx="8" fill="url(#panel)" stroke="#5a829d"/>
+<text x="575" y="203" text-anchor="middle" fill="#f3f7fa" font-size="12" font-weight="700" font-family="Arial">Public Route Table</text>
+<text x="575" y="218" text-anchor="middle" fill="#a1b7c9" font-size="9" font-family="Arial">0.0.0.0/0 → IGW</text>
+<path d="M208 207H266M404 207H460" stroke="#7dd8e8" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+<circle r="4" fill="#a5f0f3" filter="url(#glow)"><animateMotion dur="3.3s" repeatCount="indefinite" path="M209 207H460"/></circle>
+
+<rect x="78" y="257" width="154" height="65" rx="8" fill="#3a3029" stroke="#bd925e"/>
+<text x="155" y="279" text-anchor="middle" fill="#ffe9c8" font-family="Arial" font-size="11" font-weight="700">Security Group</text>
+<text x="155" y="296" text-anchor="middle" fill="#d8bc96" font-family="Arial" font-size="9">SSH · fixed /32</text>
+<text x="155" y="309" text-anchor="middle" fill="#d8bc96" font-family="Arial" font-size="9">HTTP · public</text>
+<path d="M575 231V245H155V255" fill="none" stroke="#d3ad78" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#arr)"/>
+
+<rect x="272" y="257" width="128" height="65" rx="8" fill="#1d443f" stroke="#5caa8b"/>
+<text x="336" y="282" text-anchor="middle" fill="#e7fff5" font-size="12" font-family="Arial" font-weight="700">EC2 · 01</text>
+<text x="336" y="301" text-anchor="middle" fill="#a9d4c4" font-size="10" font-family="monospace">t3.micro</text>
+<rect x="430" y="257" width="128" height="65" rx="8" fill="#1d443f" stroke="#5caa8b"/>
+<text x="494" y="282" text-anchor="middle" fill="#e7fff5" font-size="12" font-family="Arial" font-weight="700">EC2 · 02</text>
+<text x="494" y="301" text-anchor="middle" fill="#a9d4c4" font-size="10" font-family="monospace">t3.micro</text>
+<rect x="588" y="257" width="128" height="65" rx="8" fill="#1d443f" stroke="#5caa8b"/>
+<text x="652" y="282" text-anchor="middle" fill="#e7fff5" font-size="12" font-family="Arial" font-weight="700">EC2 · 03</text>
+<text x="652" y="301" text-anchor="middle" fill="#a9d4c4" font-size="10" font-family="monospace">t3.micro</text>
+<path d="M232 289H270M232 289H428M232 289H586" stroke="#d3ad78" stroke-width="1.2" stroke-dasharray="3 4" fill="none"/>
+
+<rect x="790" y="150" width="216" height="130" rx="12" fill="#342e25" stroke="#b68f55" stroke-width="1.3"/>
+<text x="898" y="178" text-anchor="middle" fill="#ffebc9" font-family="Arial" font-size="14" font-weight="700">Amazon S3</text>
+<text x="898" y="201" text-anchor="middle" fill="#d8bf99" font-family="Arial" font-size="11">tf-bucket-2024.bucket.io</text>
+<path d="M842 220H954" stroke="#95764c" opacity=".75"/>
+<text x="898" y="244" text-anchor="middle" fill="#c4ad89" font-family="Arial" font-size="10">Regional bucket resource</text>
+<text x="898" y="260" text-anchor="middle" fill="#c4ad89" font-family="Arial" font-size="10">Versioning not configured here</text>
+
+<rect x="790" y="302" width="216" height="45" rx="8" fill="#172a3d" stroke="#3b5870"/>
+<text x="898" y="321" text-anchor="middle" fill="#aec1d1" font-family="Arial" font-size="10">Terraform provisions the VPC,</text>
+<text x="898" y="335" text-anchor="middle" fill="#aec1d1" font-family="Arial" font-size="10">instances and bucket together.</text>
+<text x="34" y="403" fill="#819ab0" font-family="monospace" font-size="10">FOUNDATION LAB  /  ONE PUBLIC AZ SUBNET  /  THREE EC2 INSTANCES</text>
+<text x="1006" y="403" text-anchor="end" fill="#819ab0" font-family="monospace" font-size="10">US-EAST-1</text>
+</svg>
