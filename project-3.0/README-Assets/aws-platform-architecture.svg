@@ -2,7 +2,7 @@
 <title id="title">Project 3.0 — image service AWS architecture</title>
 <desc id="desc">Terraform provisions public and private networking, an Application Load Balancer, ECS Fargate frontend and backend services, private PostgreSQL RDS, an imported S3 bucket, and an S3-triggered Lambda processor. The stack consumes prebuilt ECR image URIs supplied as variables; CI/CD workflows are outside this Terraform project.</desc>
 <defs>
- <linearGradient id="bg" x1="0"" y1="0" x2="1" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#172b3d"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#172b3d"/></linearGradient>
  <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#82d9e7" stroke-width="1.4"/></marker>
  <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
