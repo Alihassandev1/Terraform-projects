@@ -5,7 +5,7 @@ Phase 5 combines the completed modules into the final application architecture: 
 ## Final Architecture
 
 <div align="center">
-  <img src="../../README-Assets/architecture.svg" width="100%" alt="Project 2.0 Phase 5 final AWS architecture" />
+  <img src="../README-Assets/architecture.svg" width="100%" alt="Project 2.0 Phase 5 final AWS architecture" />
 </div>
 
 - A public Application Load Balancer receives HTTP traffic.
